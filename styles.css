@@ -1,0 +1,266 @@
+body{
+    background-image: url("img/hexellence.png");
+    background-color: black;
+    margin : 0 !important;
+}
+
+
+.wraper{
+    width:  100%;
+}
+
+.sticky{
+    width: 100%;
+    position: fixed;
+    left: 0;
+    top: 12px;
+    z-index: 100;
+}
+
+.Categor{
+    width: auto;
+    background-color: rgba(54, 53, 58, 0.753);
+    color: white;
+    border: solid rgba(0, 0, 0, 0.671);
+    border-radius: 12;
+    text-align: center;
+    padding: 14px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 13px;
+    height: 45px;
+}
+
+.upper{
+    width: 65%;
+    background-color: rgba(54, 53, 58, 0.753);
+    color: white;
+    border: solid rgba(0, 0, 0, 0.671);
+    border-radius: 12;
+    text-align: center;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.upper a{
+    color: white;
+    text-decoration: none;
+}
+
+.pages { 
+    width: 85%;
+    background-color: rgba(54, 53, 58, 0.753);
+    color: white;
+    border: solid rgba(0, 0, 0, 0.671);
+    border-radius: 12;
+    text-align: center;
+    padding: 14px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 4px;
+    font-size: 24px;
+    padding-bottom: 12px;
+}
+
+#serch{
+    display: none;
+}
+
+#serch:target{
+    display: block;
+}
+
+#player_movie{
+    display: none;
+}
+
+#player_movie:target{
+    display: block;
+}
+
+#main_page{
+    display: none;
+}
+
+#action_page{
+    display: none;
+}
+
+#main_page:target{
+    display: block;
+}
+
+#action_page:target{
+    display: block;
+}
+
+#adventure_page{
+    display: none;
+}
+
+#game_page{
+    display: none;
+}
+
+#adventure_page:target{
+    display: block;
+}
+
+#game_page:target{
+    display: block;
+}
+
+#book_page{
+    display: none;
+}
+
+#book_page:target{
+    display: block;
+}
+
+#org_page{
+    display: none;
+}
+
+#org_page:target{
+    display: block;
+}
+
+#nds_page{
+    display: none;
+}
+
+#nds_page:target{
+    display: block;
+}
+
+#inst_page{
+    display: none;
+}
+
+#inst_page:target{
+    display: block;
+}
+
+#player_img{
+    display: none;
+}
+
+#player_img:target{
+    display: block;
+}
+
+ol{
+    padding: 0;
+    margin: 0;
+    list-style-type: none;
+    font-size: 18px;
+    height: 45px;
+    line-height: 200%;
+    display: inline-block;
+}
+
+ol a{
+    color : rgba(255, 136, 0, 0.911);
+    text-decoration: none;
+    display: block;
+}
+
+ol > li{
+    float: left;
+    width: 150px;
+    height: 40px;
+    border-right: 2px dashed rgba(255, 255, 255, 0.774);
+}
+
+ol > li:first-child{
+    font-size: 20px;
+    border-left: 2px dashed rgba(255, 255, 255, 0.774);
+}
+
+ol > li:hover{
+    background-color: rgba(252, 102, 15, 0.849);
+    font-size: 18px;
+}
+
+ol > li:hover > a{
+    color: white;
+}
+
+ol > li > ul{
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+    height: 50px;
+    display: none   ;
+}
+
+ol > li:hover > ul{
+    display: block;
+}
+
+ol > li > ul > li{
+    background-color: rgba(218, 92, 20, 0.822);
+    position: relative;
+    z-index: 100;
+    border-top: 2px dashed rgba(255, 255, 255, 0.774);
+}
+
+ol > li > ul > li:last-child {
+    border-bottom: 2px dashed rgba(255, 255, 255, 0.774);
+}
+
+ol > li > ul > li a{
+    color: rgb(236, 216, 205);
+}
+
+ol > li > ul > li:hover{
+    background-color: rgba(252, 102, 15, 0.945)
+}
+ol > li > ul > li:hover > a{
+    color: rgb(255, 255, 255);
+}
+
+video:fullscreen{
+    width: 1920px;
+    height: 1080px;
+}
+
+input[type="button"]{
+    background-color: rgba(197, 108, 5, 0.726);
+    color: rgba(255, 255, 255, 0.829);
+    border: solid rgba(122, 35, 0, 0.61);
+    border-radius: 5px;
+    font-size: 15px;
+}
+
+input[type="button"]:hover{
+    background-color: rgba(255, 136, 0, 0.904);
+    color: white;
+    border: solid rgba(211, 61, 1, 0.945);
+    border-radius: 5px;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+input[type="text"]{
+    background-color: rgba(197, 108, 5, 0.726);
+    color: rgba(255, 255, 255, 0.829);
+    border: solid rgba(122, 35, 0, 0.61);
+    border-radius: 5px;
+    font-size: 15px;
+}
+
+input[type="text"]:focus{
+    background-color: rgba(255, 136, 0, 0.904);
+    color: rgb(255, 255, 255);
+    border: none;
+    font-size: 18px;
+}
+
+input[type="text"]:hover{
+    background-color: rgba(255, 158, 47, 0.966);
+    border: rgba(46, 178, 255, 0.904) solid;
+    border-radius: 5px;
+    cursor: pointer;
+}
